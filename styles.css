@@ -1,0 +1,135 @@
+/* ============================
+   PALETA DE COLORES
+============================ */
+:root {
+    --primario: #fe7f22;
+    --secundario: #205a65;
+    --fondo: #f5f5f5;
+    --texto: #333;
+    --blanco: #fff;
+}
+
+/* ============================
+   ESTILO GENERAL
+============================ */
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    padding: 20px;
+    margin: 0;
+}
+
+h2 {
+    color: var(--secundario);
+    border-left: 6px solid var(--primario);
+    padding-left: 10px;
+}
+
+/* ============================
+   FORMULARIOS
+============================ */
+form {
+    background: var(--blanco);
+    padding: 20px;
+    border-radius: 6px;
+    width: 350px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background: var(--primario);
+    color: var(--blanco);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: var(--secundario);
+}
+
+/* ============================
+   TABLAS
+============================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: var(--blanco);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+th {
+    background: var(--secundario);
+    color: var(--blanco);
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #eef7f8;
+}
+
+/* ============================
+   BOTONES ESPECIALES
+============================ */
+.subir-btn {
+    background: var(--secundario);
+    color: var(--blanco);
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.subir-btn:hover {
+    background: var(--primario);
+}
+
+/* Centrar el formulario */
+.centro-formulario {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.centro-formulario form {
+    width: 400px; /* ajusta si lo quieres más grande o más pequeño */
+}
+
+.ver-pdf {
+    color: var(--secundario);
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 15px;
+    padding: 4px 0;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+.ver-pdf:hover {
+    color: var(--primario);
+    text-decoration: underline;
+    cursor: pointer;
+}
